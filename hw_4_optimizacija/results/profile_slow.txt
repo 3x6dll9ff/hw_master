@@ -1,0 +1,13 @@
+         2000004 function calls in 0.944 seconds
+
+   Ordered by: internal time
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.391    0.391    0.944    0.944 pipeline.py:29(slow_pipeline)
+  1000000    0.283    0.000    0.396    0.000 pipeline.py:25(magnitude)
+        1    0.157    0.157    0.157    0.157 {method 'tolist' of 'numpy.ndarray' objects}
+  1000000    0.114    0.000    0.114    0.000 {built-in method math.sqrt}
+        1    0.000    0.000    0.000    0.000 {method 'disable' of '_lsprof.Profiler' objects}
+        1    0.000    0.000    0.000    0.000 {built-in method builtins.len}
+
+
